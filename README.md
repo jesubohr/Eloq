@@ -38,6 +38,8 @@ The style control runs from **0** for light cleanup through **0.5** for everyday
 
 ## Try it
 
+Download the code and model weights from [Releases](https://github.com/jesubohr/Eloq/releases/latest). The wheel includes everything needed for inference. The [download guide](RELEASING.md) gives AI agents stable asset URLs, checksums, and app integration steps.
+
 With Python 3.11 or newer, run these commands from a local copy of this repository.
 
 ```sh
