@@ -4,8 +4,8 @@
 
 <h1 align="center">Eloq</h1>
 <p align="center"><strong>Speak naturally. Paste clean text.</strong></p>
-<p align="center">US English &nbsp; ? &nbsp; Works offline &nbsp; ? &nbsp; No GPU required</p>
-<p align="center"><a href="#try-it">Try it</a> &nbsp; ? &nbsp; <a href="#how-it-works">How it works</a> &nbsp; ? &nbsp; <a href="#results">Results</a> &nbsp; ? &nbsp; <a href="v2/README.md">Integration guide</a></p>
+<p align="center">US English &nbsp; &middot; &nbsp; Works offline &nbsp; &middot; &nbsp; No GPU required</p>
+<p align="center"><a href="#try-it">Try it</a> &nbsp; &middot; &nbsp; <a href="#how-it-works">How it works</a> &nbsp; &middot; &nbsp; <a href="#results">Results</a> &nbsp; &middot; &nbsp; <a href="v2/README.md">Integration guide</a></p>
 
 ---
 
@@ -94,7 +94,7 @@ These scores count exact matches. Kanso ignores whitespace differences. We used 
 
 **Where it still struggles.** Eloq matched all 250 Kanso number and date examples, but only 55 of 150 run-on sentences. In a separate check of 23 severely mistranscribed inputs, it reduced word errors on two. Review names, amounts, and negations before sending anything important.
 
-[Full measurements](v2/results.json) ? [Barali comparison](v2/heldout.json) ? [Training and test instructions](v2/README.md#validation-and-reproducibility)
+[Full measurements](v2/results.json) &middot; [Barali comparison](v2/heldout.json) &middot; [Training and test instructions](v2/README.md#validation-and-reproducibility)
 
 ## Project notes
 
