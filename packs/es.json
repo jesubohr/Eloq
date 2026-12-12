@@ -1,0 +1,12 @@
+{
+  "language": "es",
+  "version": 1,
+  "greetings": ["hola", "buenos días", "buenas tardes", "buenas noches"],
+  "questions": [
+    "qué", "cuál", "cuáles", "quién", "quiénes", "cómo", "cuándo", "dónde",
+    "adónde", "por qué", "para qué", "a qué", "a quién", "con quién",
+    "cuánto", "cuánta", "cuántos", "cuántas", "me puedes", "me puede",
+    "me podrías", "me podría", "puedes enviarme", "podrías enviarme"
+  ],
+  "hesitations": ["eh", "ehh", "em", "emm", "mmm"]
+}
