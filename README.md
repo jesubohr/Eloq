@@ -54,6 +54,20 @@ text = polish("um can you send me the report by friday", 1.0)
 print(text)  # Could you please send me the report by Friday?
 ```
 
+### Custom vocabulary
+
+Give Eloq a list of preferred spellings or map common transcription errors to the words you meant.
+
+```python
+polish("i use open ai and github", vocabulary=["OpenAI", "GitHub"])
+# I use OpenAI and GitHub.
+
+polish("um send a lock to shawn on friday", vocabulary={"a lock": "Eloq", "shawn": "Sean"})
+# Send Eloq to Sean on Friday.
+```
+
+Eloq applies each mapping wherever the phrase matches. Use a longer phrase when a word has several meanings. The [integration guide](v2/README.md#custom-vocabulary) covers matching, JSON files, and per-request vocabulary.
+
 The package includes the model weights. After installation, Eloq processes text locally without an API key. It accepts text from any recognizer and returns a string. Your app handles audio capture and insertion.
 
 For repeated dictation, import Eloq once or run `eloq --jsonl` as a persistent process. The [integration guide](v2/README.md) covers the request format and examples.

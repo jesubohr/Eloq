@@ -35,6 +35,39 @@ For a native application, keep one `eloq --jsonl` process open. Write one UTF-8 
 
 The first line shows a request and the second shows its response. The default style is 0.5. A malformed input returns an error object. Each call has no conversation history. The process caches word encodings in memory.
 
+## Custom vocabulary
+
+Pass a list of preferred spellings or a dictionary that maps transcript phrases to replacements. Python defaults to style 0.5.
+
+```python
+polish("i use open ai and github", vocabulary=["OpenAI", "GitHub"])
+# I use OpenAI and GitHub.
+
+polish("call shawn", 0.5, vocabulary={"shawn": "Sean"})
+# Call Sean.
+```
+
+Lists match the spelling you provide and spaces at capitalization changes, such as “open ai” for “OpenAI.” For other mishearings, add each variant as a dictionary key. Eloq uses transcript text alone. It does not guess which homophone you intended. For example, map “call shawn” to “Call Sean” to limit that correction to a specific phrase.
+
+Eloq ignores case and repeated spaces, matches whole words or phrases, and picks the longest match at each position. It preserves replacement spelling and applies corrections once, before cleanup. It skips protected text such as email addresses, URLs, double-quoted text, and inline code. Use nonempty, single-line strings without tabs.
+
+For the CLI, save either JSON form in a UTF-8 file such as `terms.json`.
+
+```json
+{"a lock":"Eloq","shawn":"Sean"}
+```
+
+```sh
+eloq --vocabulary terms.json "um send a lock to shawn on friday"
+```
+
+With `eloq --jsonl --vocabulary terms.json`, each request can override the file for that line. Use an empty list to disable the file for one request. Omit the field to use the file again.
+
+```json
+{"text":"Call Shawn.","vocabulary":{"shawn":"Shaun"}}
+{"text":"Call Shaun."}
+```
+
 ## How it works
 
 - A residual convolutional network learns word deletion from the English Fleet training split. Its features include repetition distances, original case and punctuation. The training pipeline tests 256 reversible changes across 64 channels. It selects by validation F1 while limiting precision and recall losses to half a percentage point each. The selected intervention removed channel 2's contribution. F1 moved from 80.25% to 80.41% on validation. See the [complete sweep](disfluency.sweep.json).

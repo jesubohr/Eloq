@@ -16,7 +16,7 @@ eloq = "eloq.__main__:main"
 only-include = [
   "v2/__init__.py", "v2/__main__.py", "v2/boundaries.py", "v2/disfluency.py",
   "v2/editor.py", "v2/language.py", "v2/lexicon.py", "v2/preservation.py",
-  "v2/prose.py", "v2/values.py", "v2/model.int8.onnx", "v2/bpe.vocab",
+  "v2/prose.py", "v2/values.py", "v2/vocabulary.py", "v2/model.int8.onnx", "v2/bpe.vocab",
   "v2/prose.onnx", "v2/prose.json", "v2/disfluency.onnx", "v2/disfluency.vocab.json",
   "v2/context.json", "v2/LICENSE", "v2/NOTICE.md"
 ]

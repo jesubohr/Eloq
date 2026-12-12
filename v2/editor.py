@@ -7,6 +7,7 @@ from .lexicon import correct, ending
 from .prose import predict
 from .preservation import preserve, targeted
 from .values import normalize
+from .vocabulary import Vocabulary, apply_vocabulary
 
 PROTECT = re.compile(r'https?://\S+|[\w.+%-]+@[\w.-]+\.\w+|(?:[\w-]+\.)+(?:com|org|net|io|dev|ai)(?:/\S*)?|'
                      r'\x60[^\x60]+\x60|"[^"]+"|“[^”]+”|(?:[A-Za-z]:\\|--)\S+|\b\w+_\w+\b', re.I)
@@ -239,9 +240,15 @@ def layout(text, style):
     return finish(punctuate(text, style), style)
 
 
-def polish(text: str, style: float) -> str:
+def polish(text: str, style: float = .5, vocabulary: Vocabulary | None = None) -> str:
     if not 0 <= style <= 1:
         raise ValueError("style must be between 0 and 1")
+    if vocabulary is not None:
+        return apply_vocabulary(text, vocabulary, PROTECT, lambda value: _polish(value, style))
+    return _polish(text, style)
+
+
+def _polish(text, style):
     if not text.strip():
         return text
     kept = preserve(text, style)
