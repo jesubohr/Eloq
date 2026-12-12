@@ -35,6 +35,31 @@ For a native application, keep one `eloq --jsonl` process open. Write one UTF-8 
 
 The first line shows a request and the second shows its response. The default style is 0.5. A malformed input returns an error object. Each call has no conversation history. The process caches word encodings in memory.
 
+## Language packs
+
+The runtime includes US English (`en`, `en-US`). Install the Spanish preview once during setup. The 0.2.0 release predates this API.
+
+```python
+from eloq import install_language, polish
+
+install_language("es")  # Download and verify once during setup.
+print(polish("me puedes enviar el informe mañana", language="es-CO"))
+# ¿Me puedes enviar el informe mañana?
+```
+
+Run `eloq --install-language es` from the CLI. Use `eloq --language es --jsonl` to set Spanish as the process default. Each request can override the default for that line.
+
+```json
+{"text":"cuánto cuesta el envío","language":"es"}
+{"text":"¿Cuánto cuesta el envío?"}
+```
+
+Regional codes such as `es-CO`, `es-MX`, and `es-419` share the same rules. Select the language explicitly. Missing or invalid packs and unsupported codes raise `LanguageError` in Python and return an error for that JSON line. Editing never downloads a pack or falls back to English.
+
+The installer verifies the SHA-256 digest before replacing a pack in `~/.eloq/packs`. Set `ELOQ_PACK_DIR` to use another directory. For offline deployment, install with the same runtime version on a connected machine, then copy that directory with the filenames intact.
+
+Spanish uses rules only. It capitalizes unpunctuated utterances, adds paired question marks for recognized openings, and removes selected leading hesitations at style 0.25 or higher. It skips multiline input, protected literals, and sentences with terminal punctuation. It can misread ambiguous questions. It does not restore missing accents, convert spoken numbers, apply formality rewrites, or run the English models. The measurements below cover English only.
+
 ## Custom vocabulary
 
 Pass a list of preferred spellings or a dictionary that maps transcript phrases to replacements. Python defaults to style 0.5.

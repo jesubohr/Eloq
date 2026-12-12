@@ -1,6 +1,9 @@
 """Match user spellings before speech cleanup and restore them after formatting."""
 import re
 
+PROTECT = re.compile(r'https?://\S+|[\w.+%-]+@[\w.-]+\.\w+|(?:[\w-]+\.)+(?:com|org|net|io|dev|ai)(?:/\S*)?|'
+                     r'\x60[^\x60]+\x60|"[^"]+"|“[^”]+”|(?:[A-Za-z]:\\|--)\S+|\b\w+_\w+\b', re.I)
+
 Vocabulary = list[str] | dict[str, str]
 LETTERS = str.maketrans("0123456789", "abcdefghij")
 

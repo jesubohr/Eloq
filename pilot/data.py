@@ -12,7 +12,7 @@ SOURCES = {
 COMPETITORS = ["stock-1.7b", "stock-4b", "koi-1.0", "satori-1.0"]
 
 
-def rows(dataset, name):
+def rows(dataset, name, *, fleet_language="en"):
     path = CACHE / dataset / (name + ".jsonl")
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -25,12 +25,12 @@ def rows(dataset, name):
         for line in source:
             if line.strip():
                 row = json.loads(line)
-                if dataset != "fleet" or row["lang"] == "en":
+                if dataset != "fleet" or row["lang"] == fleet_language:
                     yield row
 
 
-def pairs(dataset, split):
-    for row in rows(dataset, split):
+def pairs(dataset, split, *, fleet_language="en"):
+    for row in rows(dataset, split, fleet_language=fleet_language):
         if dataset == "fleet":
             yield " ".join(row["words"]), row["clean"], row["part"]
         elif dataset == "notation":

@@ -56,6 +56,18 @@ text = polish("um can you send me the report by friday", 1.0)
 print(text)  # Could you please send me the report by Friday?
 ```
 
+### Spanish preview
+
+Install this branch with `python -m pip install .` first. The published 0.2.0 wheel supports English only.
+
+```sh
+eloq --install-language es
+eloq --language es "cuánto cuesta el envío"
+# ¿Cuánto cuesta el envío?
+```
+
+Use `polish(text, language="es")` in Python. The optional pack uses rules for short utterances. English remains the default. See [language packs](v2/README.md#language-packs) for offline setup and limitations.
+
 ### Custom vocabulary
 
 Give Eloq a list of preferred spellings or map common transcription errors to the words you meant.

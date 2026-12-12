@@ -1,8 +1,23 @@
-﻿# Datasets for a small English dictation editor
+﻿# Datasets for local dictation cleanup
 
 Barali and Dictation Cleanup v3 offer **5,908 candidate training pairs** before filtering. The pilot used a subset of v3 and English Fleet labels. Add Barali next. Both teach direct editing. Neither measures how people correct their own recognizer output. I found no verified public corpus here that pairs natural, unscripted dictation with both the original ASR output and the speaker's accepted final text.
 
 The editor receives one ASR string and returns paste-ready text. Preserve meaning, tone, names, numbers, uncertainty and negation. Keep questions as questions. Apply formality changes only when the caller selects that mode.
+
+## Spanish candidates
+
+Start with [Fleet Clean Tags](https://huggingface.co/datasets/Lucasgitguy-co/fleet-clean-tags/tree/9640657fd31f3011106977dc1f15f9188dc53724) (CC BY 4.0). The pinned files contain 2,848 Spanish training rows, 157 validation rows, and 131 test rows. Use `pilot.data.rows("fleet", "train", fleet_language="es")` for word-level deletion, punctuation, and casing labels. Use `pairs` with the same arguments for input and target strings. The loader defaults to English.
+
+Training contains 1,448 fluent VoxPopuli examples (B) and 1,400 synthetic disruptions (C). Keep each source clip and its variants together. Spanish has no part A examples of natural disfluency. Fleet targets can retain recognition errors.
+
+| Source | Use | Limits |
+| --- | --- | --- |
+| [ES-Port](https://github.com/Vicomtech/esport-corpus) (CC BY-SA 3.0 Spain) | Study annotated repetitions, false starts, and fillers in 1,170 support calls, about 535,000 tokens. | Spanish from Spain, specialized vocabulary. Inspect filtered turns before treating them as editing targets. |
+| [Common Voice Spanish](https://commonvoice.mozilla.org/es/datasets) (CC0) | Use scripted prompts for casing and punctuation. Sample [spontaneous responses](https://github.com/common-voice/cv-dataset/blob/main/datasets/spontaneous-speech/README.md) to check natural pauses and fillers. | Inspect tag coverage and separate repeated prompts and speakers across splits. |
+| [OpenSLR 72](https://www.openslr.org/72/) (CC BY-SA 4.0) | Run a recognizer on Colombian recordings and measure which names and words survive cleanup. | Volunteers read sentences. The references do not capture spontaneous corrections. |
+| [CIEMPIESS TEST](https://huggingface.co/datasets/ciempiess/ciempiess_test) (CC BY-SA 4.0) | Reserve 3,558 clips of predominantly Mexican radio speech for independent evaluation. | Check transcription conventions before scoring punctuation. Keep this test set out of training. |
+
+Use [HiTZ cap-punct-es](https://huggingface.co/HiTZ/cap-punct-es) as a comparison model for punctuation and casing. We found no verified open Spanish dataset pairing spontaneous raw dictation with the speaker's accepted edits. Collect a separate, consented Colombian evaluation set with those pairs. Score number, name, and negation preservation separately from formatting. The Spanish preview uses hand-written rules and no training data.
 
 ## Sources used in the pilot
 

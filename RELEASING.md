@@ -15,7 +15,7 @@ Download assets from the [latest release](https://github.com/jesubohr/Eloq/relea
 
 1. Read `https://api.github.com/repos/jesubohr/Eloq/releases/latest` and select assets by `name`. Download from each asset's `browser_download_url`. Save the release `tag_name` so the app can pin its dependency.
 2. Install the wheel with Python 3.11 or newer: `python -m pip install <downloaded-wheel-path>`. The wheel includes all weights. Dependency installation needs network access; inference runs offline on CPU.
-3. Call `from eloq import polish`, then `polish(text, 0.5)`. Style ranges from 0 to 1. Input and output are strings containing US English text.
+3. Call `from eloq import polish`, then `polish(text, 0.5)`. Style ranges from 0 to 1. English is the default. For builds with language pack support, run `eloq --install-language es` once and pass `language="es"` for the Spanish rules preview. Version 0.2.0 supports English only.
 4. For apps in other languages, keep `python -m eloq --jsonl` running. Write one JSON request per line and read one JSON response per line. See the bundled integration guide for vocabulary and error handling.
 5. Verify downloaded assets against `SHA256SUMS` or `release.json`. Keep the license and notice files when you redistribute the runtime.
 

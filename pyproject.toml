@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "eloq"
-version = "0.2.0"
-description = "Eloq, a local US English dictation post-editor"
+version = "0.3.0.dev0"
+description = "Eloq, a local dictation editor with optional language packs"
 readme = "README.md"
 license-files = ["v2/LICENSE", "v2/NOTICE.md"]
 requires-python = ">=3.11"
@@ -17,7 +17,7 @@ Releases = "https://github.com/jesubohr/Eloq/releases"
 Documentation = "https://github.com/jesubohr/Eloq/blob/main/v2/README.md"
 
 [tool.hatch.build.targets.sdist]
-include = ["/pyproject.toml", "/README.md", "/RELEASING.md", "/scripts/release.py", "/v2"]
+include = ["/pyproject.toml", "/README.md", "/RELEASING.md", "/scripts/release.py", "/packs", "/v2"]
 exclude = ["*.pt", "*.results.json", "*.sweep.json", "/v2/test_*.py", "/v2/train_prose.py", "/v2/disfluency_train.py", "/v2/disfluency_export.py", "/v2/disfluency_test.py", "/v2/evaluate.py", "/v2/heldout.py", "/v2/heldout.json", "/v2/results.json"]
 
 [project.scripts]
@@ -26,6 +26,7 @@ eloq = "eloq.__main__:main"
 [tool.hatch.build.targets.wheel]
 only-include = [
   "v2/__init__.py", "v2/__main__.py", "v2/boundaries.py", "v2/disfluency.py",
+  "v2/english.py", "v2/packs.py", "v2/spanish.py",
   "v2/editor.py", "v2/language.py", "v2/lexicon.py", "v2/preservation.py",
   "v2/prose.py", "v2/values.py", "v2/vocabulary.py", "v2/model.int8.onnx", "v2/bpe.vocab",
   "v2/prose.onnx", "v2/prose.json", "v2/disfluency.onnx", "v2/disfluency.vocab.json",

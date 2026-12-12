@@ -32,6 +32,7 @@ jobs:
         run: |
           python -m venv "$RUNNER_TEMP/eloq-test"
           "$RUNNER_TEMP/eloq-test/bin/python" -m pip install dist/*.whl
+          "$RUNNER_TEMP/eloq-test/bin/python" -m unittest v2.test_packs v2.test_editor v2.test_vocabulary v2.test_values v2.test_language
           cd "$RUNNER_TEMP"
           "$RUNNER_TEMP/eloq-test/bin/python" -c 'from eloq import polish; assert polish("um we should we should meet on monday at nine thirty am", 0.5) == "We should meet on Monday at 9:30 AM."'
           echo '{"text":"hello world","style":0.5}' | "$RUNNER_TEMP/eloq-test/bin/python" -m eloq --jsonl
