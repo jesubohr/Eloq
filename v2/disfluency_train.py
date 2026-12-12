@@ -63,16 +63,15 @@ def activations(model, valid):
             torch.cat([y[y >= 0] for _, y in valid]))
 
 
-def train():
+def fit(data, validation):
     torch.set_num_threads(3)
     torch.set_num_interop_threads(1)
     torch.manual_seed(42)
     random.seed(42)
-    data = list(rows("train"))
     counts = Counter(key(w) for r in data for w in r["words"])
     vocab = {w: i + 2 for i, (w, n) in enumerate(counts.most_common()) if n >= 3}
     train_batches = list(batches(data, vocab))
-    valid = list(batches(rows("validation"), vocab))
+    valid = list(batches(validation, vocab))
     model = Detector(len(vocab) + 2)
     optimizer = torch.optim.AdamW(model.parameters(), lr=0.003)
     loss_fn = nn.BCEWithLogitsLoss(pos_weight=torch.tensor(3.0))
@@ -92,7 +91,11 @@ def train():
         print(epoch, score, bias, flush=True)
         if score > best:
             best, chosen, offset, checkpoint = score, epoch, bias, deepcopy(model.state_dict())
-    torch.save((checkpoint, vocab, chosen, offset), MODEL.with_suffix(".pt"))
+    return checkpoint, vocab, chosen, offset
+
+
+def train():
+    torch.save(fit(list(rows("train")), rows("validation")), MODEL.with_suffix(".pt"))
 
 
 if __name__ == "__main__":

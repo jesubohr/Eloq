@@ -1,1 +1,2 @@
 packs/*.json text eol=lf
+packs/*.md text eol=lf

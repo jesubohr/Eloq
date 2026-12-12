@@ -1,0 +1,3 @@
+# Spanish deletion model
+
+Eloq trained the Spanish word deletion model on [Fleet Clean Tags](https://huggingface.co/datasets/Lucasgitguy-co/fleet-clean-tags/tree/9640657fd31f3011106977dc1f15f9188dc53724) by Lucasgitguy-co, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Spanish rows use Fleet-2 transcripts of VoxPopuli speech and synthetic disfluencies. We selected Spanish rows, added lowercase variants without edge punctuation, learned word embeddings and convolutional filters, and calibrated the output on validation data. The pack contains no audio or source transcripts.
