@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "eloq"
+version = "0.2.0"
+description = "Eloq, a local US English dictation post-editor"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "onnxruntime>=1.23.2,<2"]
+
+[project.scripts]
+eloq = "eloq.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+only-include = [
+  "v2/__init__.py", "v2/__main__.py", "v2/boundaries.py", "v2/disfluency.py",
+  "v2/editor.py", "v2/language.py", "v2/lexicon.py", "v2/preservation.py",
+  "v2/prose.py", "v2/values.py", "v2/model.int8.onnx", "v2/bpe.vocab",
+  "v2/prose.onnx", "v2/prose.json", "v2/disfluency.onnx", "v2/disfluency.vocab.json",
+  "v2/context.json", "v2/LICENSE", "v2/NOTICE.md"
+]
+
+[tool.hatch.build.targets.wheel.sources]
+"v2" = "eloq"

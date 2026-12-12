@@ -1,0 +1,158 @@
+{
+  "unique_utterances": 200,
+  "skipped": 0,
+  "scores": {
+    "all": {
+      "n": 2800,
+      "reference_words": 59332,
+      "raw_errors": 2401,
+      "edited_errors": 2399,
+      "better": 4,
+      "worse": 1
+    },
+    "up_to_30": {
+      "n": 324,
+      "reference_words": 6218,
+      "raw_errors": 987,
+      "edited_errors": 986,
+      "better": 1,
+      "worse": 0
+    },
+    "deepgram": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 324,
+      "edited_errors": 324,
+      "better": 0,
+      "worse": 0
+    },
+    "up_to_10": {
+      "n": 908,
+      "reference_words": 21535,
+      "raw_errors": 1205,
+      "edited_errors": 1204,
+      "better": 3,
+      "worse": 1
+    },
+    "zero": {
+      "n": 1545,
+      "reference_words": 31168,
+      "raw_errors": 0,
+      "edited_errors": 0,
+      "better": 0,
+      "worse": 0
+    },
+    "over_30": {
+      "n": 23,
+      "reference_words": 411,
+      "raw_errors": 209,
+      "edited_errors": 209,
+      "better": 0,
+      "worse": 0
+    },
+    "elevenlabs": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 176,
+      "edited_errors": 176,
+      "better": 0,
+      "worse": 0
+    },
+    "elevenlabs_v3": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 135,
+      "edited_errors": 135,
+      "better": 0,
+      "worse": 0
+    },
+    "gemini": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 239,
+      "edited_errors": 238,
+      "better": 1,
+      "worse": 0
+    },
+    "gemini_25_pro": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 183,
+      "edited_errors": 182,
+      "better": 1,
+      "worse": 0
+    },
+    "gemini_31_flash_lite": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 182,
+      "edited_errors": 181,
+      "better": 1,
+      "worse": 0
+    },
+    "gemini_31_pro": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 133,
+      "edited_errors": 132,
+      "better": 1,
+      "worse": 0
+    },
+    "gemini_35_flash": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 151,
+      "edited_errors": 151,
+      "better": 0,
+      "worse": 0
+    },
+    "google_stt_v2": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 143,
+      "edited_errors": 143,
+      "better": 0,
+      "worse": 0
+    },
+    "mai_transcribe": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 138,
+      "edited_errors": 138,
+      "better": 0,
+      "worse": 0
+    },
+    "mai_transcribe_2": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 127,
+      "edited_errors": 127,
+      "better": 0,
+      "worse": 0
+    },
+    "mistral_voxtral": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 166,
+      "edited_errors": 166,
+      "better": 0,
+      "worse": 0
+    },
+    "openai": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 121,
+      "edited_errors": 123,
+      "better": 0,
+      "worse": 1
+    },
+    "whisper1": {
+      "n": 200,
+      "reference_words": 4238,
+      "raw_errors": 183,
+      "edited_errors": 183,
+      "better": 0,
+      "worse": 0
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "copy": {
+    "exact": 184,
+    "already_correct": 184,
+    "preserved": 184,
+    "closer": 0,
+    "farther": 0,
+    "char_edits": 6404
+  },
+  "pilot": {
+    "exact": 152,
+    "already_correct": 184,
+    "preserved": 151,
+    "closer": 9,
+    "farther": 54,
+    "char_edits": 6586
+  },
+  "v2": {
+    "exact": 187,
+    "already_correct": 184,
+    "preserved": 172,
+    "closer": 43,
+    "farther": 16,
+    "char_edits": 5810
+  },
+  "flow-ft": {
+    "exact": 254,
+    "already_correct": 184,
+    "preserved": 164,
+    "closer": 149,
+    "farther": 28,
+    "char_edits": 37898
+  },
+  "gemma4-e2b": {
+    "exact": 184,
+    "already_correct": 184,
+    "preserved": 163,
+    "closer": 43,
+    "farther": 36,
+    "char_edits": 6685
+  },
+  "qwen35-08b-base": {
+    "exact": 167,
+    "already_correct": 184,
+    "preserved": 159,
+    "closer": 11,
+    "farther": 36,
+    "char_edits": 29185
+  },
+  "qwen35-9b": {
+    "exact": 208,
+    "already_correct": 184,
+    "preserved": 160,
+    "closer": 95,
+    "farther": 36,
+    "char_edits": 6867
+  },
+  "s1-mini-own": {
+    "exact": 60,
+    "already_correct": 184,
+    "preserved": 45,
+    "closer": 81,
+    "farther": 229,
+    "char_edits": 9692
+  },
+  "sotto-lfm25-own": {
+    "exact": 28,
+    "already_correct": 184,
+    "preserved": 22,
+    "closer": 31,
+    "farther": 295,
+    "char_edits": 70893
+  }
+}

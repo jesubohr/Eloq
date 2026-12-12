@@ -1,0 +1,41 @@
+{
+  "test": {
+    "all": {
+      "correct": 450,
+      "predicted": 504,
+      "expected": 566,
+      "precision": 0.8928571428571429,
+      "recall": 0.7950530035335689,
+      "f1": 0.8411214953271028
+    },
+    "B": {
+      "correct": 0,
+      "predicted": 7,
+      "expected": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0
+    },
+    "A": {
+      "correct": 208,
+      "predicted": 243,
+      "expected": 305,
+      "precision": 0.8559670781893004,
+      "recall": 0.6819672131147541,
+      "f1": 0.7591240875912408
+    },
+    "C": {
+      "correct": 242,
+      "predicted": 254,
+      "expected": 261,
+      "precision": 0.952755905511811,
+      "recall": 0.9272030651340997,
+      "f1": 0.9398058252427185
+    }
+  },
+  "warm_32_words_ms": {
+    "median": 0.1666,
+    "p95": 0.1856
+  },
+  "onnx_bytes": 569358
+}

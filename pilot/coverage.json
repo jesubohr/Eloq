@@ -1,0 +1,17 @@
+{
+  "notation": {
+    "rows": 340,
+    "delete_only": 278,
+    "with_normalizer": 302
+  },
+  "fleet": {
+    "rows": 402,
+    "delete_only": 402,
+    "with_normalizer": 402
+  },
+  "kanso": {
+    "rows": 1200,
+    "delete_only": 950,
+    "with_normalizer": 1046
+  }
+}

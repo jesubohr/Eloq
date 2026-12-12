@@ -1,0 +1,645 @@
+{
+  "python": "3.12.13",
+  "os": "Windows-10-10.0.19045-SP0",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "torch": "2.9.1+cpu",
+  "threads": 1,
+  "parameters": 125167,
+  "checkpoint_bytes": 584732,
+  "training_rows": 8773,
+  "epoch": 4,
+  "runtime": "tiny.onnx",
+  "scores": {
+    "fleet": {
+      "B": {
+        "rules": {
+          "n": 86,
+          "exact": 34,
+          "originally_exact": 33,
+          "repaired": 1,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 86,
+          "exact": 34,
+          "originally_exact": 33,
+          "repaired": 1,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 86,
+          "exact": 34,
+          "originally_exact": 33,
+          "repaired": 1,
+          "damaged": 0
+        },
+        "train_input_matches": 2
+      },
+      "A": {
+        "rules": {
+          "n": 231,
+          "exact": 30,
+          "originally_exact": 30,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 231,
+          "exact": 41,
+          "originally_exact": 30,
+          "repaired": 11,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 231,
+          "exact": 41,
+          "originally_exact": 30,
+          "repaired": 11,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      },
+      "C": {
+        "rules": {
+          "n": 85,
+          "exact": 2,
+          "originally_exact": 0,
+          "repaired": 2,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 85,
+          "exact": 5,
+          "originally_exact": 0,
+          "repaired": 5,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 85,
+          "exact": 5,
+          "originally_exact": 0,
+          "repaired": 5,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      },
+      "all": {
+        "rules": {
+          "n": 402,
+          "exact": 66,
+          "originally_exact": 63,
+          "repaired": 3,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 402,
+          "exact": 80,
+          "originally_exact": 63,
+          "repaired": 17,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 402,
+          "exact": 80,
+          "originally_exact": 63,
+          "repaired": 17,
+          "damaged": 0
+        },
+        "train_input_matches": 2
+      }
+    },
+    "notation": {
+      "all": {
+        "rules": {
+          "n": 340,
+          "exact": 79,
+          "originally_exact": 0,
+          "repaired": 79,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 340,
+          "exact": 98,
+          "originally_exact": 0,
+          "repaired": 98,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 340,
+          "exact": 99,
+          "originally_exact": 0,
+          "repaired": 99,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      }
+    },
+    "kanso": {
+      "clean": {
+        "rules": {
+          "n": 300,
+          "exact": 300,
+          "originally_exact": 300,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 300,
+          "exact": 300,
+          "originally_exact": 300,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 300,
+          "exact": 300,
+          "originally_exact": 300,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "stock-1.7b": {
+          "n": 300,
+          "exact": 280,
+          "originally_exact": 300,
+          "repaired": 0,
+          "damaged": 20
+        },
+        "stock-4b": {
+          "n": 300,
+          "exact": 270,
+          "originally_exact": 300,
+          "repaired": 0,
+          "damaged": 30
+        },
+        "koi-1.0": {
+          "n": 300,
+          "exact": 295,
+          "originally_exact": 300,
+          "repaired": 0,
+          "damaged": 5
+        },
+        "satori-1.0": {
+          "n": 300,
+          "exact": 296,
+          "originally_exact": 300,
+          "repaired": 0,
+          "damaged": 4
+        },
+        "train_input_matches": 0
+      },
+      "heavy_fillers_restarts": {
+        "rules": {
+          "n": 200,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 200,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 200,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "stock-1.7b": {
+          "n": 200,
+          "exact": 23,
+          "originally_exact": 0,
+          "repaired": 23,
+          "damaged": 0
+        },
+        "stock-4b": {
+          "n": 200,
+          "exact": 72,
+          "originally_exact": 0,
+          "repaired": 72,
+          "damaged": 0
+        },
+        "koi-1.0": {
+          "n": 200,
+          "exact": 138,
+          "originally_exact": 0,
+          "repaired": 138,
+          "damaged": 0
+        },
+        "satori-1.0": {
+          "n": 200,
+          "exact": 144,
+          "originally_exact": 0,
+          "repaired": 144,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      },
+      "fillers": {
+        "rules": {
+          "n": 200,
+          "exact": 44,
+          "originally_exact": 0,
+          "repaired": 44,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 200,
+          "exact": 52,
+          "originally_exact": 0,
+          "repaired": 52,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 200,
+          "exact": 52,
+          "originally_exact": 0,
+          "repaired": 52,
+          "damaged": 0
+        },
+        "stock-1.7b": {
+          "n": 200,
+          "exact": 92,
+          "originally_exact": 0,
+          "repaired": 92,
+          "damaged": 0
+        },
+        "stock-4b": {
+          "n": 200,
+          "exact": 138,
+          "originally_exact": 0,
+          "repaired": 138,
+          "damaged": 0
+        },
+        "koi-1.0": {
+          "n": 200,
+          "exact": 146,
+          "originally_exact": 0,
+          "repaired": 146,
+          "damaged": 0
+        },
+        "satori-1.0": {
+          "n": 200,
+          "exact": 140,
+          "originally_exact": 0,
+          "repaired": 140,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      },
+      "runons": {
+        "rules": {
+          "n": 150,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 150,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 150,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "stock-1.7b": {
+          "n": 150,
+          "exact": 63,
+          "originally_exact": 0,
+          "repaired": 63,
+          "damaged": 0
+        },
+        "stock-4b": {
+          "n": 150,
+          "exact": 97,
+          "originally_exact": 0,
+          "repaired": 97,
+          "damaged": 0
+        },
+        "koi-1.0": {
+          "n": 150,
+          "exact": 90,
+          "originally_exact": 0,
+          "repaired": 90,
+          "damaged": 0
+        },
+        "satori-1.0": {
+          "n": 150,
+          "exact": 87,
+          "originally_exact": 0,
+          "repaired": 87,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      },
+      "fragments": {
+        "rules": {
+          "n": 100,
+          "exact": 80,
+          "originally_exact": 0,
+          "repaired": 80,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 100,
+          "exact": 80,
+          "originally_exact": 0,
+          "repaired": 80,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 100,
+          "exact": 80,
+          "originally_exact": 0,
+          "repaired": 80,
+          "damaged": 0
+        },
+        "stock-1.7b": {
+          "n": 100,
+          "exact": 18,
+          "originally_exact": 0,
+          "repaired": 18,
+          "damaged": 0
+        },
+        "stock-4b": {
+          "n": 100,
+          "exact": 60,
+          "originally_exact": 0,
+          "repaired": 60,
+          "damaged": 0
+        },
+        "koi-1.0": {
+          "n": 100,
+          "exact": 42,
+          "originally_exact": 0,
+          "repaired": 42,
+          "damaged": 0
+        },
+        "satori-1.0": {
+          "n": 100,
+          "exact": 71,
+          "originally_exact": 0,
+          "repaired": 71,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      },
+      "exclamations": {
+        "rules": {
+          "n": 150,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 150,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 150,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "stock-1.7b": {
+          "n": 150,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "stock-4b": {
+          "n": 150,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "koi-1.0": {
+          "n": 150,
+          "exact": 18,
+          "originally_exact": 0,
+          "repaired": 18,
+          "damaged": 0
+        },
+        "satori-1.0": {
+          "n": 150,
+          "exact": 30,
+          "originally_exact": 0,
+          "repaired": 30,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      },
+      "questions": {
+        "rules": {
+          "n": 150,
+          "exact": 78,
+          "originally_exact": 0,
+          "repaired": 78,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 150,
+          "exact": 78,
+          "originally_exact": 0,
+          "repaired": 78,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 150,
+          "exact": 78,
+          "originally_exact": 0,
+          "repaired": 78,
+          "damaged": 0
+        },
+        "stock-1.7b": {
+          "n": 150,
+          "exact": 65,
+          "originally_exact": 0,
+          "repaired": 65,
+          "damaged": 0
+        },
+        "stock-4b": {
+          "n": 150,
+          "exact": 75,
+          "originally_exact": 0,
+          "repaired": 75,
+          "damaged": 0
+        },
+        "koi-1.0": {
+          "n": 150,
+          "exact": 116,
+          "originally_exact": 0,
+          "repaired": 116,
+          "damaged": 0
+        },
+        "satori-1.0": {
+          "n": 150,
+          "exact": 122,
+          "originally_exact": 0,
+          "repaired": 122,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      },
+      "facts": {
+        "rules": {
+          "n": 250,
+          "exact": 96,
+          "originally_exact": 0,
+          "repaired": 96,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 250,
+          "exact": 0,
+          "originally_exact": 0,
+          "repaired": 0,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 250,
+          "exact": 96,
+          "originally_exact": 0,
+          "repaired": 96,
+          "damaged": 0
+        },
+        "stock-1.7b": {
+          "n": 250,
+          "exact": 4,
+          "originally_exact": 0,
+          "repaired": 4,
+          "damaged": 0
+        },
+        "stock-4b": {
+          "n": 250,
+          "exact": 113,
+          "originally_exact": 0,
+          "repaired": 113,
+          "damaged": 0
+        },
+        "koi-1.0": {
+          "n": 250,
+          "exact": 218,
+          "originally_exact": 0,
+          "repaired": 218,
+          "damaged": 0
+        },
+        "satori-1.0": {
+          "n": 250,
+          "exact": 241,
+          "originally_exact": 0,
+          "repaired": 241,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      },
+      "formatting": {
+        "rules": {
+          "n": 1200,
+          "exact": 298,
+          "originally_exact": 0,
+          "repaired": 298,
+          "damaged": 0
+        },
+        "no_numbers": {
+          "n": 1200,
+          "exact": 210,
+          "originally_exact": 0,
+          "repaired": 210,
+          "damaged": 0
+        },
+        "hybrid": {
+          "n": 1200,
+          "exact": 306,
+          "originally_exact": 0,
+          "repaired": 306,
+          "damaged": 0
+        },
+        "stock-1.7b": {
+          "n": 1200,
+          "exact": 265,
+          "originally_exact": 0,
+          "repaired": 265,
+          "damaged": 0
+        },
+        "stock-4b": {
+          "n": 1200,
+          "exact": 555,
+          "originally_exact": 0,
+          "repaired": 555,
+          "damaged": 0
+        },
+        "koi-1.0": {
+          "n": 1200,
+          "exact": 768,
+          "originally_exact": 0,
+          "repaired": 768,
+          "damaged": 0
+        },
+        "satori-1.0": {
+          "n": 1200,
+          "exact": 835,
+          "originally_exact": 0,
+          "repaired": 835,
+          "damaged": 0
+        },
+        "train_input_matches": 0
+      }
+    }
+  },
+  "deletion": {
+    "B": {
+      "correct": 0,
+      "predicted": 1,
+      "expected": 0,
+      "f1": 0.0
+    },
+    "A": {
+      "correct": 165,
+      "predicted": 178,
+      "expected": 305,
+      "f1": 0.6832
+    },
+    "C": {
+      "correct": 75,
+      "predicted": 76,
+      "expected": 261,
+      "f1": 0.4451
+    }
+  },
+  "warm_ms": {
+    "8": {
+      "p50": 0.1107,
+      "p95": 0.1282,
+      "p99": 0.1527
+    },
+    "32": {
+      "p50": 0.245,
+      "p95": 0.2729,
+      "p99": 0.3035
+    },
+    "128": {
+      "p50": 0.7833,
+      "p95": 0.8285,
+      "p99": 0.8603
+    }
+  }
+}

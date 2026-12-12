@@ -1,0 +1,7 @@
+# Model and data credits
+
+The runtime includes [Edge-Punct-Casing](https://huggingface.co/frankyoujian/Edge-Punct-Casing) by frankyoujian under the Apache License 2.0. The k2-fsa sherpa-onnx project packaged the model. Kairoi mirrors the unmodified [INT8 weights and vocabulary](https://huggingface.co/Kairoi-LLC/edge-punct-casing-en-onnx/tree/deba599f26eb11018627bd64647b745739a08142). See LICENSE for the Apache terms. We wrote a separate tokenizer and inference wrapper.
+
+We trained new weights for word deletion on the English portion of [Fleet Clean Tags](https://huggingface.co/datasets/Lucasgitguy-co/fleet-clean-tags/tree/9640657fd31f3011106977dc1f15f9188dc53724) by Lucasgitguy-co under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The source includes Fleet-2 outputs based on DisfluencySpeech by Kyra Wang and Dorien Herremans and VoxPopuli. See the dataset card for upstream credits. We filtered languages, extracted features, trained on the training partition and selected weights on validation data.
+
+We used the [Smol-rewrite training partition of SmolTalk](https://huggingface.co/datasets/HuggingFaceTB/smoltalk/tree/5feaf2fd3ffca7c237fc38d1861bc30365d48ffa/data/smol-rewrite) by Hugging Face under Apache 2.0. We derived new punctuation and case labels, trained a convolutional network and extracted local context preferences. We included no raw data files or private dictation in this distribution.

@@ -1,0 +1,30 @@
+{
+  "n": 20,
+  "copy": {
+    "exact": 0,
+    "character_edits": 356,
+    "word_edits": 87,
+    "closer": 0,
+    "farther": 0,
+    "tied": 20
+  },
+  "tiny": {
+    "exact": 1,
+    "character_edits": 325,
+    "word_edits": 79,
+    "closer": 14,
+    "farther": 0,
+    "tied": 6,
+    "clean_retained": 20
+  },
+  "candidate": {
+    "exact": 1,
+    "character_edits": 325,
+    "word_edits": 79,
+    "closer": 14,
+    "farther": 0,
+    "tied": 6,
+    "clean_retained": 20
+  },
+  "different_outputs": 0
+}

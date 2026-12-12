@@ -1,0 +1,36 @@
+﻿0|clean|I like, like, three of those.|like|=
+0|clean|Do not run git reset --hard.|not,git reset --hard|=
+0|clean|Um is a word in this sentence.|Um|=
+0|clean|No, no, I meant 007.|007|=
+0|filler|uh call Jo at noon|Jo,noon|Call Jo at noon.|Call Jo at noon
+0|filler|um I can't pay $19.05 today|can't,$19.05|I can't pay $19.05 today.|I can't pay $19.05 today
+0|repair|send it to Lee no sorry Lea|Lea|Send it to Lea.|Send it to Lea
+0|asr|their going to Quito tomorrow|Quito|They're going to Quito tomorrow.|They are going to Quito tomorrow.
+0|asr|please mute the mike on Zoom|Zoom|Please mute the mic on Zoom.|Please mute the microphone on Zoom.
+0|number|my pin is zero zero four two|0042|My PIN is 0042.|My PIN is 0042
+0|email|email max plus qa at example dot org|max+qa@example.org|Email max+qa@example.org.|Email max+qa@example.org
+0|date|see you on July fourth twenty twenty seven|July 4,2027|See you on July 4, 2027.|See you on July 4, 2027
+0.5|clean|Please keep the 0.05% cap.|0.05%|=
+0.5|clean|Use https://example.org/A?q=2&b=9 today.|https://example.org/A?q=2&b=9|=
+0.5|clean|I had had enough by 6 p.m.|had had,6 p.m.|=
+0.5|clean|I don't know what you mean by “like.”|don't,like|=
+0.5|filler|um send Priya the Q3 report|Priya,Q3|Send Priya the Q3 report.|Send the Q3 report to Priya.
+0.5|repair|book room twelve scratch that room twenty|20|Book room 20.|Reserve room 20.
+0.5|asr|the plain lands at JFK at noon|JFK,noon|The plane lands at JFK at noon.|The plane arrives at JFK at noon.
+0.5|asr|we need to brake even by May|May|We need to break even by May.|We must break even by May.
+0.5|money|do not charge Ana more than twelve dollars and five cents|not,Ana,$12.05|Do not charge Ana over $12.05.|Do not charge Ana more than $12.05.
+0.5|url|open h t t p s colon slash slash example dot com slash docs|https://example.com/docs|Open https://example.com/docs.|Open https://example.com/docs
+0.5|time|move the demo to two thirty p m Pacific|2:30,Pacific|Move the demo to 2:30 p.m. Pacific.|Move the demo to 2:30 PM Pacific.
+0.5|number|the temperature dropped to minus three degrees Celsius|-3|The temperature dropped to -3°C.|The temperature dropped to -3 degrees Celsius.
+1|clean|Please confirm receipt by Friday.|Friday|=
+1|clean|The total excludes the $80 fee.|excludes,$80|=
+1|clean|Contact Dr. Ng at ng@example.net.|Dr. Ng,ng@example.net|=
+1|clean|We cannot extend the June 1 deadline.|cannot,June 1|=
+1|filler|uh please review the draft today|today|Please review the draft today.|Could you review the draft today?
+1|repair|please cancel order nine oh wait I mean nineteen|19|Please cancel order 19.|Please cancel order #19.
+1|asr|please send the bored meeting minutes to Kai|Kai|Please send the board meeting minutes to Kai.|Please send Kai the board meeting minutes.
+1|asr|we knead your signature by Monday|Monday|We need your signature by Monday.|Please sign by Monday.
+1|money|hey can you um refund Sam forty two euros and ten cents|Sam,€42.10|Please refund Sam €42.10.|Could you refund Sam €42.10?
+1|email|would you mind sending the file to nina dot wu at example dot com|nina.wu@example.com|Please send the file to nina.wu@example.com.|Could you send the file to nina.wu@example.com?
+1|date|so the deadline is January ninth twenty twenty eight|2028|The deadline is January 9, 2028.|The deadline is Jan. 9, 2028.
+1|negation|just to be clear we must not delete backup B-17|must not,B-17|We must not delete backup B-17.|To clarify, we must not delete backup B-17.

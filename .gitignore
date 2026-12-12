@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+pilot/cache/
+
+dist/
+*.pyc
+.env*
+v2/development.json

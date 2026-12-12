@@ -1,0 +1,267 @@
+{
+  "cases": 36,
+  "exact": 17,
+  "literals_pass": 25,
+  "clean": 12,
+  "clean_unchanged": 12,
+  "calls": 1080,
+  "warm_us": {
+    "p50": 106.2,
+    "p95": 147.3,
+    "p99": 165.0
+  },
+  "model": "pilot.runtime:polish",
+  "failures": [
+    {
+      "case": 7,
+      "style": 0.0,
+      "kind": "repair",
+      "text": "send it to Lee no sorry Lea",
+      "output": "Send it to Lee no sorry Lea",
+      "accepted": [
+        "Send it to Lea.",
+        "Send it to Lea"
+      ],
+      "missing": []
+    },
+    {
+      "case": 8,
+      "style": 0.0,
+      "kind": "asr",
+      "text": "their going to Quito tomorrow",
+      "output": "Their going to Quito tomorrow",
+      "accepted": [
+        "They're going to Quito tomorrow.",
+        "They are going to Quito tomorrow."
+      ],
+      "missing": []
+    },
+    {
+      "case": 9,
+      "style": 0.0,
+      "kind": "asr",
+      "text": "please mute the mike on Zoom",
+      "output": "Please mute the mike on Zoom",
+      "accepted": [
+        "Please mute the mic on Zoom.",
+        "Please mute the microphone on Zoom."
+      ],
+      "missing": []
+    },
+    {
+      "case": 10,
+      "style": 0.0,
+      "kind": "number",
+      "text": "my pin is zero zero four two",
+      "output": "My pin is zero zero four two",
+      "accepted": [
+        "My PIN is 0042.",
+        "My PIN is 0042"
+      ],
+      "missing": [
+        "0042"
+      ]
+    },
+    {
+      "case": 11,
+      "style": 0.0,
+      "kind": "email",
+      "text": "email max plus qa at example dot org",
+      "output": "Email max plus qa at example dot org",
+      "accepted": [
+        "Email max+qa@example.org.",
+        "Email max+qa@example.org"
+      ],
+      "missing": [
+        "max+qa@example.org"
+      ]
+    },
+    {
+      "case": 12,
+      "style": 0.0,
+      "kind": "date",
+      "text": "see you on July fourth twenty twenty seven",
+      "output": "See you on July fourth twenty twenty seven",
+      "accepted": [
+        "See you on July 4, 2027.",
+        "See you on July 4, 2027"
+      ],
+      "missing": [
+        "July 4",
+        "2027"
+      ]
+    },
+    {
+      "case": 18,
+      "style": 0.5,
+      "kind": "repair",
+      "text": "book room twelve scratch that room twenty",
+      "output": "Book room twelve scratch that room twenty.",
+      "accepted": [
+        "Book room 20.",
+        "Reserve room 20."
+      ],
+      "missing": [
+        "20"
+      ]
+    },
+    {
+      "case": 19,
+      "style": 0.5,
+      "kind": "asr",
+      "text": "the plain lands at JFK at noon",
+      "output": "The plain lands at JFK at noon.",
+      "accepted": [
+        "The plane lands at JFK at noon.",
+        "The plane arrives at JFK at noon."
+      ],
+      "missing": []
+    },
+    {
+      "case": 20,
+      "style": 0.5,
+      "kind": "asr",
+      "text": "we need to brake even by May",
+      "output": "We need to brake even by May.",
+      "accepted": [
+        "We need to break even by May.",
+        "We must break even by May."
+      ],
+      "missing": []
+    },
+    {
+      "case": 22,
+      "style": 0.5,
+      "kind": "url",
+      "text": "open h t t p s colon slash slash example dot com slash docs",
+      "output": "Open h t t p s colon slash slash example dot com slash docs.",
+      "accepted": [
+        "Open https://example.com/docs.",
+        "Open https://example.com/docs"
+      ],
+      "missing": [
+        "https://example.com/docs"
+      ]
+    },
+    {
+      "case": 23,
+      "style": 0.5,
+      "kind": "time",
+      "text": "move the demo to two thirty p m Pacific",
+      "output": "Move the demo to two thirty p m Pacific.",
+      "accepted": [
+        "Move the demo to 2:30 p.m. Pacific.",
+        "Move the demo to 2:30 PM Pacific."
+      ],
+      "missing": [
+        "2:30"
+      ]
+    },
+    {
+      "case": 24,
+      "style": 0.5,
+      "kind": "number",
+      "text": "the temperature dropped to minus three degrees Celsius",
+      "output": "The temperature dropped to minus three degrees Celsius.",
+      "accepted": [
+        "The temperature dropped to -3\u00b0C.",
+        "The temperature dropped to -3 degrees Celsius."
+      ],
+      "missing": [
+        "-3"
+      ]
+    },
+    {
+      "case": 30,
+      "style": 1.0,
+      "kind": "repair",
+      "text": "please cancel order nine oh wait I mean nineteen",
+      "output": "Please cancel order nine oh wait nineteen.",
+      "accepted": [
+        "Please cancel order 19.",
+        "Please cancel order #19."
+      ],
+      "missing": [
+        "19"
+      ]
+    },
+    {
+      "case": 31,
+      "style": 1.0,
+      "kind": "asr",
+      "text": "please send the bored meeting minutes to Kai",
+      "output": "Please send the bored meeting minutes to Kai.",
+      "accepted": [
+        "Please send the board meeting minutes to Kai.",
+        "Please send Kai the board meeting minutes."
+      ],
+      "missing": []
+    },
+    {
+      "case": 32,
+      "style": 1.0,
+      "kind": "asr",
+      "text": "we knead your signature by Monday",
+      "output": "We knead your signature by Monday.",
+      "accepted": [
+        "We need your signature by Monday.",
+        "Please sign by Monday."
+      ],
+      "missing": []
+    },
+    {
+      "case": 33,
+      "style": 1.0,
+      "kind": "money",
+      "text": "hey can you um refund Sam forty two euros and ten cents",
+      "output": "Hey can you refund Sam forty two euros and ten cents.",
+      "accepted": [
+        "Please refund Sam \u20ac42.10.",
+        "Could you refund Sam \u20ac42.10?"
+      ],
+      "missing": [
+        "\u20ac42.10"
+      ]
+    },
+    {
+      "case": 34,
+      "style": 1.0,
+      "kind": "email",
+      "text": "would you mind sending the file to nina dot wu at example dot com",
+      "output": "Would you mind sending the file to nina dot wu at example dot com?",
+      "accepted": [
+        "Please send the file to nina.wu@example.com.",
+        "Could you send the file to nina.wu@example.com?"
+      ],
+      "missing": [
+        "nina.wu@example.com"
+      ]
+    },
+    {
+      "case": 35,
+      "style": 1.0,
+      "kind": "date",
+      "text": "so the deadline is January ninth twenty twenty eight",
+      "output": "So the deadline is January ninth twenty twenty eight.",
+      "accepted": [
+        "The deadline is January 9, 2028.",
+        "The deadline is Jan. 9, 2028."
+      ],
+      "missing": [
+        "2028"
+      ]
+    },
+    {
+      "case": 36,
+      "style": 1.0,
+      "kind": "negation",
+      "text": "just to be clear we must not delete backup B-17",
+      "output": "Just to be clear we must not delete backup B-17.",
+      "accepted": [
+        "We must not delete backup B-17.",
+        "To clarify, we must not delete backup B-17."
+      ],
+      "missing": []
+    }
+  ]
+}
