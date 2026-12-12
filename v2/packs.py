@@ -1,18 +1,20 @@
 """Install pinned language data explicitly. Editing never downloads files."""
 from functools import lru_cache
 import hashlib
+from io import BytesIO
 import json
 import os
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
 from urllib.request import urlopen
+from zipfile import ZipFile
 
 
 PACKS = {
     "es": (
-        "https://raw.githubusercontent.com/jesubohr/Eloq/26c5b619bc833cc68ad6c86327d27ee1b34dfa76/packs/es.json",
-        "101aee6918299399c4b7f28c1d74655ee3f3af3833a4e58a496f0673dcab4c19",
+        "https://raw.githubusercontent.com/jesubohr/Eloq/f90c110c7356d036b940957a5369176016b99462/packs/es.zip",
+        "beac054a8fcbdc4a7dc5ca9c4ba9020569a65a6ac6aaaa007d39cb032375a7e9",
     ),
 }
 
@@ -35,7 +37,7 @@ def language_code(language):
 
 def _path(code):
     folder = Path(os.environ.get("ELOQ_PACK_DIR", Path.home() / ".eloq" / "packs"))
-    return folder / f"{code}-{PACKS[code][1][:12]}.json"
+    return folder / f"{code}-{PACKS[code][1][:12]}.zip"
 
 
 def _verify(data, code):
@@ -49,7 +51,7 @@ def install_language(language: str) -> Path:
         raise LanguageError("Eloq already includes US English.")
     path = _path(code)
     with urlopen(PACKS[code][0], timeout=30) as response:
-        data = response.read(1024 * 1024)
+        data = response.read(16 * 1024 * 1024)
     _verify(data, code)
     path.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=path.parent) as folder:
@@ -70,4 +72,8 @@ def _read_pack(path, code):
     except OSError as error:
         raise LanguageError(f"Cannot read {code} pack. Run eloq --install-language {code}.") from error
     _verify(data, code)
-    return json.loads(data)
+    from .disfluency import session_for
+    with ZipFile(BytesIO(data)) as archive:
+        return (json.loads(archive.read("rules.json")),
+                session_for(archive.read("disfluency.onnx")),
+                json.loads(archive.read("vocab.json")))

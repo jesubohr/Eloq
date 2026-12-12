@@ -66,7 +66,7 @@ eloq --language es "cuánto cuesta el envío"
 # ¿Cuánto cuesta el envío?
 ```
 
-Use `polish(text, language="es")` in Python. The optional pack uses rules for short utterances. English remains the default. See [language packs](v2/README.md#language-packs) for offline setup and limitations.
+Use `polish(text, language="es")` in Python. The optional pack combines a Spanish neural model for hesitations and repetitions with rules for sentence formatting. English remains the default. See [language packs](v2/README.md#language-packs) and [Spanish evaluation results](packs/README.md).
 
 ### Custom vocabulary
 

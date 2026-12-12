@@ -58,7 +58,9 @@ Regional codes such as `es-CO`, `es-MX`, and `es-419` share the same rules. Sele
 
 The installer verifies the SHA-256 digest before replacing a pack in `~/.eloq/packs`. Set `ELOQ_PACK_DIR` to use another directory. For offline deployment, install with the same runtime version on a connected machine, then copy that directory with the filenames intact.
 
-Spanish uses rules only. It capitalizes unpunctuated utterances, adds paired question marks for recognized openings, and removes selected leading hesitations at style 0.25 or higher. It skips multiline input, protected literals, and sentences with terminal punctuation. It can misread ambiguous questions. It does not restore missing accents, convert spoken numbers, apply formality rewrites, or run the English models. The measurements below cover English only.
+If you installed the earlier rules preview, rerun `eloq --install-language es` after updating the runtime. The new ZIP includes Spanish ONNX weights, a vocabulary, rules, and credits. At style 0.25 or higher, Eloq removes selected leading hesitations and uses the model to identify likely fillers and repetitions. Lower styles skip deletion. Rules capitalize unpunctuated utterances and add paired question marks for recognized openings.
+
+Spanish skips multiline input, protected literals, and sentences with terminal punctuation. It can misread ambiguous questions or intentional repetition. It does not restore missing accents, convert spoken numbers, apply formality rewrites, or run the English models. See the [Spanish evaluation](../packs/README.md). The measurements below cover English only.
 
 ## Custom vocabulary
 

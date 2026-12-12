@@ -16,7 +16,7 @@ class LanguagePacks(unittest.TestCase):
         folder = self.enterContext(tempfile.TemporaryDirectory())
         self.enterContext(patch.dict(os.environ, ELOQ_PACK_DIR=folder))
         self.download = self.enterContext(patch(f"{__package__}.packs.urlopen"))
-        data = (Path(__file__).parents[1] / "packs/es.json").read_bytes()
+        data = (Path(__file__).parents[1] / "packs/es.zip").read_bytes()
         self.download.return_value = io.BytesIO(data)
 
     def test_explicit_install(self):
@@ -44,6 +44,12 @@ class LanguagePacks(unittest.TestCase):
             ("cuánto cuesta el envío", "¿Cuánto cuesta el envío?"),
             ("hola me puedes enviar el informe mañana", "Hola, ¿me puedes enviar el informe mañana?"),
             ("eh nos vemos el lunes", "Nos vemos el lunes."),
+            ("me puedes em enviar el informe", "¿Me puedes enviar el informe?"),
+            ("tenemos que tenemos que salir ahora", "Tenemos que salir ahora."),
+            ("no no lo hagas", "No no lo hagas."),
+            ("muy muy bien", "Muy muy bien."),
+            ("mi clave es dos dos tres", "Mi clave es dos dos tres."),
+            ("en mil en mil novecientos", "En mil en mil novecientos."),
             ("este es el informe", "Este es el informe."),
             ("  no cobres 007  ", "  No cobres 007.  "),
         ]:
@@ -51,6 +57,7 @@ class LanguagePacks(unittest.TestCase):
         for literal in ["¿Qué tal?", "¡Hola!", "sí\nno", "usa `git status`", "ve a https://ejemplo.co"]:
             self.assertEqual(polish(literal, language="es"), literal)
         self.assertEqual(polish("eh hola", 0, language="es"), "Eh hola.")
+        self.assertEqual(polish("necesito eh ayuda", 0, language="es"), "Necesito eh ayuda.")
         self.assertEqual(polish("uso open ai", vocabulary=["OpenAI"], language="es"), "Uso OpenAI.")
         self.download.assert_called_once()
 

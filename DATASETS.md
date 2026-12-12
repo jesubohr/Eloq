@@ -17,7 +17,7 @@ Training contains 1,448 fluent VoxPopuli examples (B) and 1,400 synthetic disrup
 | [OpenSLR 72](https://www.openslr.org/72/) (CC BY-SA 4.0) | Run a recognizer on Colombian recordings and measure which names and words survive cleanup. | Volunteers read sentences. The references do not capture spontaneous corrections. |
 | [CIEMPIESS TEST](https://huggingface.co/datasets/ciempiess/ciempiess_test) (CC BY-SA 4.0) | Reserve 3,558 clips of predominantly Mexican radio speech for independent evaluation. | Check transcription conventions before scoring punctuation. Keep this test set out of training. |
 
-Use [HiTZ cap-punct-es](https://huggingface.co/HiTZ/cap-punct-es) as a comparison model for punctuation and casing. We found no verified open Spanish dataset pairing spontaneous raw dictation with the speaker's accepted edits. Collect a separate, consented Colombian evaluation set with those pairs. Score number, name, and negation preservation separately from formatting. The Spanish preview uses hand-written rules and no training data.
+We trained the [Spanish deletion model](packs/README.md) on Fleet and checked its behavior on OpenSLR 72 and CIEMPIESS TEST transcripts. We found no verified open Spanish dataset pairing spontaneous raw dictation with the speaker's accepted edits. Collect a separate, consented Colombian evaluation set with those pairs. Score number, name, and negation preservation separately from formatting.
 
 ## Sources used in the pilot
 

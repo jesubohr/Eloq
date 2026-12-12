@@ -1,4 +1,4 @@
-﻿"""English word deletion scores. Load ONNX on the first nonempty input."""
+﻿"""Word deletion features and ONNX scoring for local language models."""
 import json
 from functools import cache
 from pathlib import Path
@@ -31,19 +31,22 @@ def features(words, vocab):
     return result
 
 
-@cache
-def _runtime():
+def session_for(model):
     import onnxruntime as ort
 
     options = ort.SessionOptions()
     options.intra_op_num_threads = options.inter_op_num_threads = 1
-    return ort.InferenceSession(str(MODEL), options, providers=["CPUExecutionProvider"]), json.loads(
-        VOCAB.read_text(encoding="utf8"))
+    return ort.InferenceSession(model, options, providers=["CPUExecutionProvider"])
 
 
-def probabilities(words: list[str]) -> list[float]:
+@cache
+def _runtime():
+    return session_for(str(MODEL)), json.loads(VOCAB.read_text(encoding="utf8"))
+
+
+def probabilities(words: list[str], runtime=None) -> list[float]:
     if not words:
         return []
-    session, vocab = _runtime()
+    session, vocab = runtime or _runtime()
     x = np.asarray([features(words, vocab)], dtype=np.int64)
     return session.run(None, {"words": x})[0][0].tolist()

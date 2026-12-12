@@ -1,0 +1,61 @@
+{
+  "detector": {
+    "correct": 124,
+    "predicted": 127,
+    "expected": 139,
+    "precision": 0.9763779527559056,
+    "recall": 0.8920863309352518,
+    "f1": 0.9323308270676691
+  },
+  "editor": {
+    "rules": {
+      "rows": 131,
+      "exact_words": 66,
+      "word_errors": 138,
+      "target_words": 3612,
+      "fluent_changed": 0
+    },
+    "neural": {
+      "rows": 131,
+      "exact_words": 85,
+      "word_errors": 79,
+      "target_words": 3612,
+      "fluent_changed": 0
+    }
+  },
+  "colombia": {
+    "rows": 4903,
+    "rules_changed": 0,
+    "neural_changed": 6,
+    "additional_changes": 6,
+    "additional_removed_words": 8,
+    "most_common": {
+      "en": 4,
+      "este": 2,
+      "actor": 2
+    }
+  },
+  "ciempiess": {
+    "rows": 3558,
+    "rules_changed": 6,
+    "neural_changed": 760,
+    "additional_changes": 756,
+    "additional_removed_words": 1218,
+    "most_common": {
+      "de": 263,
+      "en": 133,
+      "que": 117,
+      "el": 106,
+      "la": 99,
+      "y": 93,
+      "a": 41,
+      "con": 30,
+      "los": 28,
+      "em": 28
+    }
+  },
+  "warm_ms": {
+    "0.5": 0.2603,
+    "0.95": 0.4285
+  }
+}
